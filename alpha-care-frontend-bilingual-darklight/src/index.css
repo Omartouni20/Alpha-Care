@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --bg-main: #f7fcfe;
+  --bg-surface: rgba(255,255,255,0.84);
+  --bg-card: #ffffff;
+  --bg-soft: #eef8fb;
+  --text-main: #22314f;
+  --text-muted: #5f6f8e;
+  --border-soft: rgba(44, 66, 152, 0.10);
+}
+
+html.dark {
+  color-scheme: dark;
+  --bg-main: #081327;
+  --bg-surface: rgba(10,20,42,0.8);
+  --bg-card: #0f1d39;
+  --bg-soft: #132748;
+  --text-main: #edf6fb;
+  --text-muted: #a9bdd7;
+  --border-soft: rgba(170, 214, 230, 0.10);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', 'Cairo', sans-serif;
+  background: var(--bg-main);
+  color: var(--text-main);
+  transition: background-color .25s ease, color .25s ease;
+}
+
+* { box-sizing: border-box; }
+
+a { color: inherit; text-decoration: none; }
+
+.section-pattern {
+  background-image: radial-gradient(circle at 1px 1px, rgba(42,188,210,0.12) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #2c4298 0%, #2abcd2 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.glass-card {
+  background: var(--bg-surface);
+  backdrop-filter: blur(18px);
+}
+
+.panel-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-soft);
+}
+
+.surface-soft {
+  background: var(--bg-soft);
+}
+
+.text-muted {
+  color: var(--text-muted);
+}
+
+.story-scrollbar::-webkit-scrollbar { height: 8px; }
+.story-scrollbar::-webkit-scrollbar-thumb { background: rgba(44, 66, 152, 0.25); border-radius: 999px; }
